@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Form</title>
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      background: linear-gradient(135deg, #FFF9F5 0%, #FFE5E5 100%);
+      color: #6B4E3D;
+      padding: 40px 30px;
+    }
+
+    .order-container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: #fffaf7;
+      padding: 50px;
+      border-radius: 20px;
+      box-shadow: 0 8px 24px rgba(139, 111, 92, 0.15);
+    }
+
+    h1 {
+      text-align: center;
+      color: #A67C6D;
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #C9A78C;
+      font-style: italic;
+      margin-bottom: 40px;
+      font-size: 18px;
+    }
+
+    .form-group {
+      margin-bottom: 30px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 10px;
+      color: #8B6F5C;
+      font-weight: 600;
+    }
+
+    input[type="text"],
+    textarea {
+      width: 100%;
+      padding: 14px;
+      border: 2px solid #FFE5E5;
+      border-radius: 12px;
+      background: #FFF9F5;
+      font-family: 'Georgia', serif;
+      font-size: 15px;
+      color: #6B4E3D;
+      transition: all 0.3s ease;
+    }
+
+    textarea {
+      height: 100px;
+      resize: vertical;
+    }
+
+    input[type="text"]:focus,
+    textarea:focus {
+      outline: none;
+      border-color: #FFD4D4;
+      box-shadow: 0 0 0 4px rgba(255, 212, 212, 0.2);
+    }
+
+    /* === Kotak Section === */
+    .menu-box {
+      background-color: #FFF5F0;
+      border-radius: 12px;
+      border: 2px solid #FFE5E5;
+      padding: 20px;
+      margin-bottom: 30px;
+    }
+
+    .menu-box h3 {
+      color: #A67C6D;
+      margin-bottom: 15px;
+      font-size: 20px;
+    }
+
+    /* Style umum untuk semua pilihan */
+    input[type="checkbox"],
+    input[type="radio"] {
+      display: none;
+    }
+
+    .option-label {
+      display: block;
+      background-color: #fde9e9;
+      border: 2px solid transparent;
+      border-radius: 10px;
+      padding: 10px 16px;
+      margin: 6px 0;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .option-label:hover {
+      background-color: #FFD4D4;
+    }
+
+    /* Efek kalau dipilih */
+    input[type="checkbox"]:checked + .option-label,
+    input[type="radio"]:checked + .option-label {
+      background-color: #FFD4D4;
+      border: 2px solid #FFC9B0;
+      color: #6B4E3D;
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 16px;
+      background: linear-gradient(135deg, #FFD4D4, #FFC9B0);
+      border: none;
+      border-radius: 15px;
+      color: #6B4E3D;
+      font-size: 18px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(212, 165, 165, 0.3);
+      transition: all 0.3s ease;
+    }
+
+    .submit-btn:hover {
+      background: linear-gradient(135deg, #FFC9B0, #FFB5A0);
+      transform: translateY(-2px);
+    }
+
+    .submit-btn:active {
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <div class="order-container">
+    <h1>Order Form</h1>
+    <p class="subtitle">Choose your favorite bakery and drinks!</p>
+
+    <form onsubmit="return false">
+      <!-- Nama -->
+      <div class="form-group">
+        <label for="name">Full Name <span style="color:#FF6B6B">*</span></label>
+        <input type="text" id="name" name="name" placeholder="Enter your full name..." required>
+      </div>
+
+      <div class="form-group">
+        <label for="password">Customer Login Password <span style="color:#FF6B6B">*</span></label>
+        <input type="password" id="password" name="password" placeholder="Enter your password..." required>
+      </div>
+
+      <!-- Food Menu -->
+      <div class="menu-box">
+        <h3>Food Menu</h3>
+        <input type="checkbox" id="food1"><label for="food1" class="option-label">Classic Croissant</label>
+        <input type="checkbox" id="food2"><label for="food2" class="option-label">Chocolate Muffin</label>
+        <input type="checkbox" id="food3"><label for="food3" class="option-label">Strawberry Tart</label>
+        <input type="checkbox" id="food4"><label for="food4" class="option-label">Whole Wheat Bread</label>
+        <input type="checkbox" id="food5"><label for="food5" class="option-label">Macaron Pastel</label>
+        <input type="checkbox" id="food6"><label for="food6" class="option-label">Pumpkin Pie <em>(Available in October)</em></label>
+      </div>
+
+      <!-- Drink Menu -->
+      <div class="menu-box">
+        <h3>Drink Menu</h3>
+        <input type="checkbox" id="drink1"><label for="drink1" class="option-label">Cafe Au Lait</label>
+        <input type="checkbox" id="drink2"><label for="drink2" class="option-label">Sparkling Berry Lemonade</label>
+        <input type="checkbox" id="drink3"><label for="drink3" class="option-label">Salted Caramel Latte</label>
+        <input type="checkbox" id="drink4"><label for="drink4" class="option-label">Earl Grey Latte</label>
+      </div>
+
+      <!-- Ordering Method -->
+      <div class="menu-box">
+        <h3>Ordering Method</h3>
+        <input type="radio" name="orderType" id="takeaway"><label for="takeaway" class="option-label">Take Away</label>
+        <input type="radio" name="orderType" id="dinein"><label for="dinein" class="option-label">Dine In</label>
+      </div>
+
+      <!-- Payment Method -->
+      <div class="menu-box">
+        <h3>Payment Method</h3>
+        <input type="radio" name="payment" id="cash"><label for="cash" class="option-label">Cash</label>
+        <input type="radio" name="payment" id="card"><label for="card" class="option-label">Card</label>
+        <input type="radio" name="payment" id="transfer"><label for="transfer" class="option-label">Transfer</label>
+      </div>
+
+      <!-- Special Request -->
+      <div class="form-group">
+        <label for="specialRequests">Any Request?</label>
+        <textarea id="specialRequests" name="specialRequests" placeholder="Write your special request here..."></textarea>
+      </div>
+
+      <button type="submit" class="submit-btn">🛒 Order Now</button>
+    </form>
+  </div>
+</body>
+</html>

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Georgia', serif;
+            background: #FFF9F5;
+            color: #6B4E3D;
+            padding: 30px;
+        }
+        .menu-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        h1 {
+            text-align: center;
+            color: #A67C6D;
+            font-size: 42px;
+            margin-bottom: 15px;
+            letter-spacing: 2px;
+        }
+        .subtitle {
+            text-align: center;
+            color: #C9A78C;
+            font-style: italic;
+            margin-bottom: 40px;
+            font-size: 18px;
+        }
+        .menu-section {
+            margin-bottom: 50px;
+            background: linear-gradient(135deg, #FFF5F0, #FFEBE5);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 4px 16px rgba(139, 111, 92, 0.1);
+        }
+        .menu-section h2 {
+            color: #A67C6D;
+            font-size: 28px;
+            margin-bottom: 20px;
+            text-align: center;
+            letter-spacing: 1px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        th {
+            background: linear-gradient(135deg, #FFD4D4, #FFC9B0);
+            color: #6B4E3D;
+            padding: 15px;
+            text-align: left;
+            font-size: 16px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+        td {
+            padding: 15px;
+            border-bottom: 1px solid #FFE5E5;
+        }
+        tr:last-child td {
+            border-bottom: none;
+        }
+        tr:hover {
+            background: #FFF9F5;
+        }
+        .product-img {
+            width: 80px;
+            height: 80px;
+            border-radius: 10px;
+            object-fit: cover;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .price {
+            color: #D4A5A5;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        .ordered-list, .unordered-list {
+            margin: 20px 0;
+            padding-left: 20px;
+        }
+        .ordered-list li, .unordered-list li {
+            margin: 10px 0;
+            line-height: 1.6;
+            font-size: 15px;
+        }
+        .notes-section {
+            background: #FFF5F0;
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 20px;
+            border-left: 4px solid #FFD4D4;
+        }
+        .notes-section h3 {
+            color: #A67C6D;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+        .special-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #FFB5A0, #FFA5A5);
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            margin-left: 10px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="menu-container">
+        <h1>Our Delicious Menu</h1>
+        <p class="subtitle">Freshly baked treats and premium beverages</p>
+
+        <div class="menu-section">
+            <h2>🍞 Food Menu</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width: 100px;">Image</th>
+                        <th style="width: 250px;">Name</th>
+                        <th style="width: 120px;">Price</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <div class="product-img" style="background: linear-gradient(135deg, #FFE5D0, #FFD4B8); display: flex; align-items: center; justify-content: center; font-size: 40px;">🥐</div>
+                        </td>
+                        <td><strong>Classic Croissant</strong></td>
+                        <td class="price">$3.50</td>
+                        <td>Buttery, flaky layers of perfection, baked fresh every morning</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="product-img" style="background: linear-gradient(135deg, #C9A78C, #A67C6D); display: flex; align-items: center; justify-content: center; font-size: 40px;">🧁</div>
+                        </td>
+                        <td><strong>Chocolate Muffin</strong></td>
+                        <td class="price">$4.00</td>
+                        <td>Rich chocolate muffin with melted chocolate chips inside</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="product-img" style="background: linear-gradient(135deg, #FFB5C5, #FF9BAD); display: flex; align-items: center; justify-content: center; font-size: 40px;">🍓</div>
+                        </td>
+                        <td><strong>Strawberry Tart</strong></td>
+                        <td class="price">$5.50</td>
+                        <td>Fresh strawberries on creamy custard with crispy pastry base</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="product-img" style="background: linear-gradient(135deg, #D4C5A5, #C9B78C); display: flex; align-items: center; justify-content: center; font-size: 40px;">🍞</div>
+                        </td>
+                        <td><strong>Whole Wheat Bread</strong></td>
+                        <td class="price">$6.00</td>
+                        <td>Healthy and hearty whole wheat loaf, perfect for sandwiches</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="product-img" style="background: linear-gradient(135deg, #FFD4F5, #FFC5E8); display: flex; align-items: center; justify-content: center; font-size: 40px;">🌈</div>
+                        </td>
+                        <td><strong>Macaron Pastel</strong></td>
+                        <td class="price">$2.50</td>
+                        <td>Delicate French macarons in assorted pastel colors and flavors</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="product-img" style="background: linear-gradient(135deg, #FFB566, #FFA54F); display: flex; align-items: center; justify-content: center; font-size: 40px;">🥧</div>
+                        </td>
+                        <td><strong>Pumpkin Pie</strong> <span class="special-badge">October Special!</span></td>
+                        <td class="price">$7.00</td>
+                        <td>Seasonal favorite with spiced pumpkin filling and whipped cream</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <ol class="ordered-list">
+                <li><strong>Classic Croissant</strong> - Our signature buttery pastry, perfect for breakfast</li>
+                <li><strong>Chocolate Muffin</strong> - A chocolate lover's dream come true</li>
+                <li><strong>Strawberry Tart</strong> - Fresh fruit meets delicate pastry</li>
+                <li><strong>Whole Wheat Bread</strong> - Nutritious and delicious for daily meals</li>
+                <li><strong>Macaron Pastel</strong> - Colorful treats for special moments</li>
+                <li><strong>Pumpkin Pie</strong> - Available throughout October only!</li>
+            </ol>
+
+            <div class="notes-section">
+                <h3>Baker's Notes:</h3>
+                <ul class="unordered-list">
+                    <li>All pastries are baked fresh daily using premium ingredients</li>
+                    <li>Gluten-free options available upon request</li>
+                    <li>We use organic flour and natural sweeteners</li>
+                    <li>Seasonal specials change monthly</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="menu-section">
+            <h2>☕ Drink Menu</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width: 100px;">Image</th>
+                        <th style="width: 250px;">Name</th>
+                        <th style="width: 120px;">Price</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <div class="product-img" style="background: linear-gradient(135deg, #C9A78C, #A67C6D); display: flex; align-items: center; justify-content: center; font-size: 40px;">☕</div>
+                        </td>
+                        <td><strong>Cafe Au Lait</strong></td>
+                        <td class="price">$4.50</td>
+                        <td>Classic French coffee with steamed milk - smooth and comforting</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="product-img" style="background: linear-gradient(135deg, #FFB5C5, #FF9BAD); display: flex; align-items: center; justify-content: center; font-size: 40px;">🍋</div>
+                        </td>
+                        <td><strong>Sparkling Berry Lemonade</strong></td>
+                        <td class="price">$3.50</td>
+                        <td>Refreshing non-coffee drink with mixed berries and fizzy lemonade</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="product-img" style="background: linear-gradient(135deg, #D4A5A5, #C99595); display: flex; align-items: center; justify-content: center; font-size: 40px;">🍮</div>
+                        </td>
+                        <td><strong>Salted Caramel Latte</strong></td>
+                        <td class="price">$5.50</td>
+                        <td>Sweet coffee with house-made salted caramel and velvety foam</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="product-img" style="background: linear-gradient(135deg, #D4C5A5, #C9B78C); display: flex; align-items: center; justify-content: center; font-size: 40px;">🫖</div>
+                        </td>
+                        <td><strong>Earl Grey Latte</strong></td>
+                        <td class="price">$4.75</td>
+                        <td>Special tea latte with aromatic bergamot and smooth steamed milk</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <ol class="ordered-list">
+                <li><strong>Cafe Au Lait</strong> - Classic coffee for traditionalists</li>
+                <li><strong>Sparkling Berry Lemonade</strong> - Perfect refresher for non-coffee drinkers</li>
+                <li><strong>Salted Caramel Latte</strong> - Our most popular sweet coffee option</li>
+                <li><strong>Earl Grey Latte</strong> - Elegant tea-based alternative</li>
+            </ol>
+
+            <div class="notes-section">
+                <h3>Beverage Recommendations:</h3>
+                <ul class="unordered-list">
+                    <li>Pair our Cafe Au Lait with a Classic Croissant for an authentic French breakfast</li>
+                    <li>The Salted Caramel Latte complements chocolate pastries perfectly</li>
+                    <li>Try our Sparkling Berry Lemonade on warm afternoons</li>
+                    <li>All coffee drinks can be made with oat milk, almond milk, or soy milk</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

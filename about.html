@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Sweet Moments Bakery & Café</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #FFF9F5 0%, #FFE5E5 100%);
+            color: #6B4E3D;
+            line-height: 1.6;
+            letter-spacing: 0.5px;
+        }
+
+        .about-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #A67C6D;
+            font-size: 42px;
+            margin-bottom: 15px;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #C9A78C;
+            font-style: italic;
+            margin-bottom: 40px;
+            font-size: 18px;
+            letter-spacing: 1px;
+        }
+
+        .story-section {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 40px;
+            border-radius: 20px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 16px rgba(139, 111, 92, 0.1);
+        }
+
+        .story-section h2 {
+            color: #A67C6D;
+            font-size: 28px;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        .story-section p {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #6B4E3D;
+            margin-bottom: 15px;
+        }
+
+        .bakery-photo {
+            width: 100%;
+            max-width: 600px;
+            height: 300px;
+            margin: 30px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 15px;
+            font-size: 80px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+            background: linear-gradient(135deg, #FFD4D4, #FFC9B0);
+        }
+
+        .team-section {
+            background: linear-gradient(135deg, #FFF5F0, #FFEBE5);
+            padding: 40px;
+            border-radius: 20px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 16px rgba(139, 111, 92, 0.1);
+        }
+
+        .team-section h2 {
+            color: #A67C6D;
+            font-size: 28px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .team-member {
+            text-align: center;
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .team-member:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(139, 111, 92, 0.2);
+        }
+
+        .team-photo {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 50px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .team-member h3 {
+            color: #A67C6D;
+            font-size: 20px;
+            margin-bottom: 5px;
+        }
+
+        .team-member .role {
+            color: #C9A78C;
+            font-style: italic;
+            font-size: 14px;
+        }
+
+        .values-section {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 4px 16px rgba(139, 111, 92, 0.1);
+        }
+
+        .values-section h2 {
+            color: #A67C6D;
+            font-size: 28px;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .values-section > p {
+            text-align: center;
+            color: #8B6F5C;
+            margin-bottom: 20px;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .value-card {
+            background: linear-gradient(135deg, #FFF5F0, #FFEBE5);
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            border-left: 4px solid #FFD4D4;
+        }
+
+        .value-card h3 {
+            color: #A67C6D;
+            font-size: 20px;
+            margin: 15px 0 10px 0;
+        }
+
+        .value-card p {
+            font-size: 14px;
+            color: #8B6F5C;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="about-container">
+        <h1>Our Story</h1>
+        <p class="subtitle">A family tradition baked with love since 2025</p>
+
+        <div class="story-section">
+            <h2>How It All Began</h2>
+            <p>Sweet Moments Bakery & Café began from a simple love for baking, the joy of mixing dough, the aroma of bread rising in the oven, and the happiness that comes from sharing something made with heart. In 2025, that passion found its first home in a cozy little kitchen, where fresh pastries were crafted with care and enjoyed by the local community every weekend.</p>
+
+            <p>What started with just a few favorite bread recipes soon grew into something much bigger. Encouraged by the smiles and support of neighbors and friends, a quaint storefront opened in the heart of town, welcoming people to gather, relax, and enjoy life's sweetest moments together.</p>
+
+            <p>Today, that same passion continues to rise. Our team arrives before dawn, shaping dough by hand, decorating pastries with creativity, and brewing coffee that warms each day. We honor traditional baking methods while embracing new ideas, because when love for baking meets the finest ingredients, magic happens in every bite.</p>
+
+            <div class="bakery-photo">🍪</div>
+        </div>
+
+        <div class="team-section">
+            <h2>Meet Our Team</h2>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="team-photo" style="background: linear-gradient(135deg, #FFD4D4, #FFC9B0);">👩‍🍳</div>
+                    <h3>Angliena</h3>
+                    <p class="role">Member</p>
+                </div>
+                <div class="team-member">
+                    <div class="team-photo" style="background: linear-gradient(135deg, #FFC9B0, #FFB5A0);">👨‍🍳</div>
+                    <h3>Daveed</h3>
+                    <p class="role">Member</p>
+                </div>
+                <div class="team-member">
+                    <div class="team-photo" style="background: linear-gradient(135deg, #FFE5D0, #FFD4B8);">👩</div>
+                    <h3>Ghina</h3>
+                    <p class="role">Member</p>
+                </div>
+                <div class="team-member">
+                    <div class="team-photo" style="background: linear-gradient(135deg, #FFB5C5, #FF9BAD);">👩‍🍳</div>
+                    <h3>Nita</h3>
+                    <p class="role">Member</p>
+                </div>
+                <div class="team-member">
+                    <div class="team-photo" style="background: linear-gradient(135deg, #FFDAC9, #FFC5B5);">👩</div>
+                    <h3>Siti</h3>
+                    <p class="role">Member</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="values-section">
+            <h2>Our Mission & Values</h2>
+            <p>What guides us every day</p>
+
+            <div class="values-grid">
+                <div class="value-card">
+                    <div style="font-size: 40px; margin-bottom: 10px;">🌾</div>
+                    <h3>Natural Ingredients</h3>
+                    <p>We use only organic flour, natural sweeteners, and locally sourced ingredients. No preservatives, no artificial colors, just pure goodness.</p>
+                </div>
+                <div class="value-card">
+                    <div style="font-size: 40px; margin-bottom: 10px;">🤝</div>
+                    <h3>Community First</h3>
+                    <p>We support local farmers and suppliers, donate day-old bread to community shelters, and host baking workshops for children.</p>
+                </div>
+                <div class="value-card">
+                    <div style="font-size: 40px; margin-bottom: 10px;">♻️</div>
+                    <h3>Sustainability</h3>
+                    <p>We minimize waste through composting, use eco-friendly packaging, and power our ovens with renewable energy sources.</p>
+                </div>
+                <div class="value-card">
+                    <div style="font-size: 40px; margin-bottom: 10px;">❤️</div>
+                    <h3>Baked with Love</h3>
+                    <p>Every item is handcrafted with care and attention to detail. We treat each customer like family and every order like it's for someone special.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
